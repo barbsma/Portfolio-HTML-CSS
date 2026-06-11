@@ -1,0 +1,122 @@
+ /* importa fontes do google fonte */
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@100..900&display=swap');
+*  {
+    margin: 0;
+    padding: 0;
+}
+
+    
+
+body {
+    box-sizing: border-box; 
+    background-color:black;
+}
+
+.cabecalho {
+    padding: 3% 0 0 5%;
+    
+}
+.cabecalho_menu{
+    display: flex;
+   gap: 60px;
+   
+}
+.cabecalho_menu_links{
+    font-family:"Montserrat", sans-serif ;
+    font-weight: 600;
+    font-size: 24px;
+    color: #22d4fd;
+    text-decoration: none;
+}
+strong {
+    
+    color: #22d4fd
+}
+
+
+.apresentacao {
+ 
+    padding: 10% 5%;
+    display: flex;
+    align-items: center,;
+    justify-content: space-between;
+}
+
+.apresentacao-conteudo{
+   color:white ;
+    width: 615px ;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+ }
+
+.apresentacao_conteudo_titulo {
+   
+    font-size: 36px;
+    font-family: "Krona One", sans-serif;  
+}
+
+ .titulo-destaque {
+  
+    color: #22d4fd;
+ }
+
+ .apresentacao_conteudo_texto {
+   
+    font-size: 24px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+ }
+
+ .apresentacao_conteudo_links {
+   
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px ;
+ }
+
+ .apresentacao_conteudo_links_subtitulos{
+    
+    font-family: "Krona One", sans-serif;
+    font-weight: 400;
+ }
+
+    .apresentacao_conteudo_links_ancora {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        background-color: black;
+        width: 375px;
+        text-align: center;
+        border-radius: 8px;
+         text-decoration: none;
+         font-size: 24px;
+         padding: 21.5px 0;
+         color: white;
+         font-family: "Montserrat", sans-serif;
+         font-weight: 600;
+         border: 2px solid #22d4fd;
+}
+ 
+.apresentacao_conteudo_links_ancora:hover {
+    background-color: #272727;
+}
+ 
+.rodape {
+       background-color: #22d4fd;
+    height: 80px;
+       color: #22d4fd;
+}
+
+.rodape_texto{
+    background-color: #22d4fd;
+    color: black;
+    padding: 24px;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+}
